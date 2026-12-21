@@ -1,8 +1,14 @@
 # Antoine Savelli
 
-I'm a data operations analyst in Arlington, VA, open to remote. I'm looking for data operations roles in AI evaluation and data quality, and in financial and market data.
+I'm a data operations analyst in Arlington, VA, open to remote. I started with survey and research data at Oregon Tech, Stanford, HarrisX and SimpsonScarborough, and now work with market data in Paramo, my own research system. I'm looking for data operations roles in AI evaluation and data quality, and in financial and market data.
 
-I write no code by hand. AI coding agents write it under my direction.
+**Making slow data work faster without losing the checks:**
+
+- **HarrisX:** I reworked the SPSS code behind a major monthly client deliverable and added a sheet that catches errors.
+- **[SimpsonScarborough](https://antoine-savelli.com/ai-implementation):** I tested an LLM against the vendor that coded our survey answers. It came within 5 to 10%, and the firm ended a $50k annual contract. I also built a SQL pipeline, with AI assistance, that replaced daily manual data pulls.
+- **[Paramo](https://antoine-savelli.com/work#paramo):** a scan of the full price history found severe split errors in 1,182 of 16,163 stock symbols. Comparing vendors caught adjusted prices mixed in with unadjusted ones.
+
+**Working with AI agents:** in the projects here, AI coding agents write the code under rules and tests I set. I then test their output. I plant errors with known answers to see whether an agent finds them, check results against an independent source, and decide what gets accepted. If a fixed rule can do the job, I use the rule instead of AI. There's more on [how I use AI](https://antoine-savelli.com/approach).
 
 **Start with the one closest to your work:**
 
