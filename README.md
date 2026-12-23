@@ -5,8 +5,8 @@ I'm a data operations analyst in Arlington, VA, open to remote. I started with s
 **Making slow data work faster without losing the checks:**
 
 - **HarrisX:** I reworked the SPSS code behind a major monthly client deliverable and added a sheet that catches errors.
-- **[SimpsonScarborough](https://antoine-savelli.com/ai-implementation):** I tested an LLM against the vendor that coded our survey answers. It came within 5 to 10%, and the firm ended a $50k annual contract. I also built a SQL pipeline, with AI assistance, that replaced daily manual data pulls.
-- **[Paramo](https://antoine-savelli.com/work#paramo):** a scan of the full price history found severe split errors in 1,182 of 16,163 stock symbols. Comparing vendors caught adjusted prices mixed in with unadjusted ones.
+- **[SimpsonScarborough](https://antoine-savelli.com/ai-implementation):** I tested an LLM against the vendor that coded our survey answers. The two matched 90 to 95% of the time, and the firm ended a $50k annual contract. I also built a SQL pipeline, with AI assistance, that replaced daily manual data pulls.
+- **[Paramo](https://antoine-savelli.com/work#paramo):** a scan of the full price history found severe split errors in 1,182 of 16,163 stock symbols. Checking against SEC Form 4 trade prices caught dividend-adjusted prices mixed in with unadjusted ones.
 
 **Working with AI agents:** in the projects here, AI coding agents write the code under rules and tests I set. I then test their output. I plant errors with known answers to see whether an agent finds them, check results against an independent source, and decide what gets accepted. If a fixed rule can do the job, I use the rule instead of AI. There's more on [how I use AI](https://antoine-savelli.com/approach).
 
