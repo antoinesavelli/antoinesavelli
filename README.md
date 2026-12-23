@@ -1,6 +1,6 @@
 # Antoine Savelli
 
-I'm a data operations analyst in Arlington, VA, open to remote. I started with survey and research data at Oregon Tech, Stanford, HarrisX and SimpsonScarborough, and now work with market data in Paramo, my own research system. I'm hands-on with SQL, and I'm looking for data operations roles in AI evaluation and data quality, and in financial and market data.
+I'm a data operations analyst in Arlington, VA, open to remote. I started with survey and research data at Oregon Tech, Stanford, HarrisX and SimpsonScarborough, and now work with market data in Paramo, my own research system. I'm hands-on with SQL and R, and I'm looking for data operations roles in AI evaluation and data quality, and in financial and market data.
 
 **Making slow data work faster without losing the checks:**
 
